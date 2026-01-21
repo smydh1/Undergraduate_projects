@@ -13,9 +13,9 @@ _5) Task recognition (template / colour-based):Classified tasks using template m
 _6) Peripheral integration for multi-task execution:Ultrasonic distance-based stopping (TRIG/ECHO) and Servo camera tilt control using_  
 
 One task example: football kiking:
-<p align="center">
-  <img src="assets/demo_figure1.png" width="300">
-</p>
+```
+assets/demo_figure1.png
+```
 
 The Template Matching process:
 <p align="center">
