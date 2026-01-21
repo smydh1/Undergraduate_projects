@@ -12,14 +12,19 @@ _4) Task marker detection & automatic stopping: Detected magenta task markers us
 _5) Task recognition (template / colour-based):Classified tasks using template matching and ROI colour detection (red/yellow/green/blue)_  
 _6) Peripheral integration for multi-task execution:Ultrasonic distance-based stopping (TRIG/ECHO) and Servo camera tilt control using_  
 
+The overall look of the car:
+```
+assets/demo_figure2.png
+```
 One task example: football kiking:
 ```
 assets/demo_figure1.png
 ```
 
+
 The Template Matching process:
 <p align="center">
-  <img src="assets/demo_figure2.png" width="300">
+  <img src="assets/demo_figure3.png" width="300">
 </p>
 
 
